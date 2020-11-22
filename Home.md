@@ -11,7 +11,7 @@ Tinkercad doesn't seem to have an official list of available shapes, but the chi
 Run this script on each shape generator menu page, to create the html for the Tinkercad shape generator list page:
 
 `
-"&nbsp; <h3>Page "+document.querySelector(".item.active").innerText + "</h3>"+"\n" +
+"  <h3>Page "+document.querySelector(".item.active").innerText + "</h3>"+"\n" +
 "  <div class=\"column-image-list\">"+"\n" +
 (Array.from(document.querySelectorAll(".sidebar-item")).map(item => 
   "    <div class=\"image-and-caption\">\n      <h4>" + 
