@@ -2,7 +2,7 @@
 
 This site is mostly a static site for the course material for Engineering Your Story. 
 
-So far, the Wiki only need to contain one thing, so it's right here on the home page.
+So far, the Wiki only needs to contain one thing, so it's right here on the home page.
 
 ## Tinkercad Shape Generator List
 
